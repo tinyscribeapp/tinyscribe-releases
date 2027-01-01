@@ -6,7 +6,7 @@
 # No sudo. It replaces TinyScribe.app in that folder and nothing else.
 set -eu
 
-REPO="vishnuchilamakuru/tinyscribe-releases"
+REPO="tinyscribeapp/tinyscribe-releases"
 BASE="${TINYSCRIBE_BASE:-https://github.com/$REPO/releases}"
 
 die() { echo "tinyscribe install: $*" >&2; exit 1; }

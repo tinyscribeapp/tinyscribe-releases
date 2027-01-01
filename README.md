@@ -9,7 +9,7 @@ macOS 13 or newer, Apple silicon (M1 and later). Free.
 Run this in Terminal:
 
 ```sh
-/usr/bin/curl -fsSL https://raw.githubusercontent.com/vishnuchilamakuru/tinyscribe-releases/HEAD/install.sh | sh
+/usr/bin/curl -fsSL https://raw.githubusercontent.com/tinyscribeapp/tinyscribe-releases/HEAD/install.sh | sh
 ```
 
 This puts `TinyScribe.app` in `/Applications` (the script uses `~/Applications` if it cannot write there), check the download against its SHA-256 fingerprint, and open the app. It does not use sudo. You can [read the script](install.sh) first.
