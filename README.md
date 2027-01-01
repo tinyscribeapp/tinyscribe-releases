@@ -4,23 +4,15 @@
 
 macOS 13 or newer, Apple silicon (M1 and later). Free.
 
-> Status: this repository is not published yet. The commands below work once the first release (v0.1.0) is uploaded.
-
 ## Install
 
-With the install script:
+Run this in Terminal:
 
 ```sh
 /usr/bin/curl -fsSL https://raw.githubusercontent.com/vishnuchilamakuru/tinyscribe-releases/HEAD/install.sh | sh
 ```
 
-Or with Homebrew:
-
-```sh
-brew install --cask vishnuchilamakuru/tinyscribe/tinyscribe
-```
-
-Both put `TinyScribe.app` in `/Applications` (the script uses `~/Applications` if it cannot write there), check the download against its SHA-256 fingerprint, and open the app. Neither uses sudo. You can [read the script](install.sh) first.
+This puts `TinyScribe.app` in `/Applications` (the script uses `~/Applications` if it cannot write there), check the download against its SHA-256 fingerprint, and open the app. It does not use sudo. You can [read the script](install.sh) first.
 
 Run the same command again to update. Your settings, vocabulary and downloaded models are kept.
 
@@ -30,7 +22,7 @@ macOS asks for three permissions: **Microphone**, **Accessibility** (to paste fo
 
 ## Not notarised
 
-TinyScribe is signed with a self-made certificate, not an Apple Developer ID, so it is not notarised. A browser download would be blocked on first open; the install script and the cask clear that flag for you. If you download the zip by hand, run:
+TinyScribe is signed with a self-made certificate, not an Apple Developer ID, so it is not notarised. A browser download would be blocked on first open; the install script clears that flag for you. If you download the zip by hand, run:
 
 ```sh
 xattr -dr com.apple.quarantine /Applications/TinyScribe.app
@@ -49,7 +41,6 @@ If the script fails with a certificate or "download failed" error, it uses the m
 ## Uninstall
 
 ```sh
-brew uninstall --cask tinyscribe      # if you used Homebrew
-rm -rf /Applications/TinyScribe.app   # if you used the script
+rm -rf /Applications/TinyScribe.app
 rm -rf ~/Library/Application\ Support/TinyScribe   # also removes downloaded models
 ```
