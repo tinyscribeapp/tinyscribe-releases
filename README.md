@@ -87,3 +87,7 @@ If the script fails with a certificate or "download failed" error, it uses the m
 rm -rf /Applications/TinyScribe.app
 rm -rf ~/Library/Application\ Support/TinyScribe   # also removes downloaded models
 ```
+
+## Third-party licences
+
+TinyScribe uses [TinyASR](https://github.com/dkaraush/tinyasr) (Apache 2.0) and [Silero VAD](https://github.com/snakers4/silero-vad) (MIT). The notice and full licence texts are in [licenses](licenses).

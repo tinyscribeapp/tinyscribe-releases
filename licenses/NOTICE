@@ -1,0 +1,12 @@
+TinyScribe links, bundles or downloads the following third-party components.
+
+TinyASR (speech recognition library, TinyPar paragraph model, TinyLID language identification, Zipformer models)
+  https://github.com/dkaraush/tinyasr  - Apache License 2.0 (see LICENSE-TinyASR)
+  Models were trained primarily on YODAS v3 (ESPnet), CC BY 3.0: https://huggingface.co/datasets/espnet/yodas3
+  Files: libtinyasr.a (linked), tinypar.tpar and tinylid.bin (gzipped), *.tzf speech models. The model files are downloaded, not included in the app.
+
+Silero VAD (voice activity detection, silero_vad.onnx)
+  https://github.com/snakers4/silero-vad  - MIT License (see LICENSE-Silero)
+  Downloaded with the models, not included in the app.
+
+TinyScribe was inspired by TinyFlow (https://github.com/apowaf/TinyFlow, GPL-3.0). No TinyFlow code is used.
